@@ -25,7 +25,7 @@ shapes = [S, Z, I, O, J, L, T]
 shape_colors = [(0, 255, 0), (255, 0, 0), (0, 255, 255), (255, 255, 0), (255, 165, 0), (0, 0, 255), (128, 0, 128)]
 
 # ---  (VELOCIDAD) ---
-velocidad_juego = 0.30 
+velocidad_juego = 0.15
 
 def main_menu(win):
     run = True
